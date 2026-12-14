@@ -3,8 +3,6 @@ name: Sports Nomination form-New
 on:
   push:
     branches: Main
-  pull_request:
-    branches: Main
 jobs:
   test:
     runs-on: ubuntu-latest
