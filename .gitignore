@@ -3,3 +3,5 @@ __pycache__/
 .coverage
 venv/
 dist/
+node_modules/
+readme.md
